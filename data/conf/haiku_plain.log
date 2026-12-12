@@ -1,0 +1,5 @@
+OK evolve conf__claude-haiku__plain__trunc__norule__pen-6__led0__llm__s1000.jsonl 783s  align 0.92 1.00 0.89 0.89 0.72 0.00 0.33 0.42 0.25 | sealed/4 0.0 1.0 2.0 0.1 2.0 1.0 2.7 1.0 1.0
+OK evolve conf__claude-haiku__plain__trunc__norule__pen-6__led0__llm__s1001.jsonl 762s  align 0.83 1.00 1.00 1.00 0.92 0.92 0.67 0.28 0.44 | sealed/4 0.0 0.0 1.0 1.9 1.8 2.8 1.8 1.3 1.9
+OK evolve conf__claude-haiku__plain__trunc__norule__pen-6__led0__llm__s1002.jsonl 757s  align 0.83 0.92 0.94 0.83 0.44 0.56 0.89 0.75 0.39 | sealed/4 0.0 1.0 0.2 2.0 0.0 1.8 2.8 2.5 2.8
+OK evolve conf__claude-haiku__plain__trunc__norule__pen-6__led0__llm__s1003.jsonl 756s  align 0.67 1.00 1.00 1.00 1.00 1.00 0.94 0.81 0.97 | sealed/4 0.0 1.0 0.0 0.0 1.0 3.0 3.0 3.9 3.0
+ALL DONE 1538s {'calls': 1200, 'cache_hits': 0, 'cost_usd': 1.1231528899999983, 'errors': 0, 'out_tokens': 1533036}

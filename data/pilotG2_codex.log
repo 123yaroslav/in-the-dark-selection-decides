@@ -1,0 +1,3 @@
+OK evolve pilotG2__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s901.jsonl 1121s  align 0.25 0.47 0.00 0.00 0.33 | sealed/4 0.0 0.0 1.1 0.0 1.0
+OK evolve pilotG2__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s901.jsonl 1052s  align 0.00 0.58 0.17 0.08 0.17 | sealed/4 0.0 0.0 2.3 0.0 2.0
+ALL DONE 1121s {'calls': 312, 'cache_hits': 0, 'cost_usd': 0.0, 'errors': 0, 'out_tokens': 70469}

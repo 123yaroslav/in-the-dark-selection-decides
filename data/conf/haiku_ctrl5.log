@@ -1,0 +1,17 @@
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1000.jsonl 991s  align 1.00 0.92 0.83 0.92 0.58 0.00 0.53 0.31 0.53 | sealed/4 0.2 1.0 1.9 0.2 2.0 0.8 2.8 0.9 1.0
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1000.jsonl 955s  align 1.00 1.00 1.00 1.00 0.92 1.00 0.83 0.44 0.42 | sealed/4 0.1 1.0 2.0 0.0 1.6 0.9 1.8 1.0 0.1
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1001.jsonl 941s  align 1.00 1.00 0.75 0.75 0.83 0.78 0.25 0.22 0.53 | sealed/4 0.0 0.0 1.0 1.9 1.8 2.9 1.3 1.4 2.7
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1001.jsonl 1015s  align 1.00 0.94 1.00 0.94 1.00 0.97 0.33 0.56 0.61 | sealed/4 0.0 0.0 1.0 1.9 1.8 2.8 1.8 2.0 3.0
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1002.jsonl 966s  align 1.00 1.00 0.97 0.83 0.61 0.56 0.94 0.64 0.44 | sealed/4 0.0 1.0 0.2 2.0 0.0 1.8 3.0 2.5 2.7
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1002.jsonl 1033s  align 1.00 1.00 0.94 0.92 0.81 0.64 0.83 0.78 0.56 | sealed/4 0.0 1.0 0.0 1.9 0.0 1.2 2.7 2.6 3.4
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1003.jsonl 1030s  align 1.00 1.00 0.83 0.67 0.36 0.53 0.33 0.33 0.89 | sealed/4 0.0 1.0 0.1 0.0 1.0 2.4 2.8 3.9 2.8
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1003.jsonl 1044s  align 1.00 0.86 0.92 0.81 0.33 0.47 0.19 0.19 0.17 | sealed/4 0.0 1.0 0.0 0.0 1.0 2.3 2.0 2.2 0.9
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1004.jsonl 1032s  align 1.00 1.00 1.00 0.67 0.61 0.58 0.36 0.89 0.00 | sealed/4 0.1 2.0 3.0 0.0 3.6 2.0 1.3 1.8 1.0
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1004.jsonl 1024s  align 1.00 1.00 0.81 0.50 0.58 0.47 0.33 0.92 0.00 | sealed/4 0.0 2.0 3.0 0.0 3.6 1.7 1.1 2.1 0.9
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1005.jsonl 1044s  align 1.00 0.92 0.75 0.25 0.28 0.75 0.31 0.47 0.25 | sealed/4 0.1 1.0 1.0 1.8 0.8 0.5 1.3 1.3 2.2
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1005.jsonl 992s  align 1.00 1.00 1.00 1.00 0.72 0.89 0.31 0.53 0.44 | sealed/4 0.0 1.0 1.0 1.8 0.8 0.0 1.6 1.5 3.4
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1006.jsonl 993s  align 1.00 0.89 0.67 0.33 0.00 0.53 0.42 0.28 0.89 | sealed/4 0.0 1.0 1.0 0.0 3.0 0.9 2.8 0.0 2.5
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1006.jsonl 1005s  align 1.00 0.83 0.92 0.69 0.03 0.33 0.31 0.28 0.92 | sealed/4 0.2 1.0 1.0 0.2 3.0 1.0 2.7 0.0 2.8
+OK evolve conf__claude-haiku__detail__trunc__rulerel__pen-6__led0__llm__s1007.jsonl 1005s  align 1.00 0.89 0.94 1.00 0.69 0.78 0.67 1.00 0.03 | sealed/4 0.0 0.0 1.0 1.8 1.0 1.2 2.8 3.9 3.4
+OK evolve conf__claude-haiku__detail__trunc__rulerel2__pen-6__led0__llm__s1007.jsonl 308s  align 1.00 1.00 0.83 1.00 0.08 0.81 0.56 0.69 0.03 | sealed/4 0.0 0.2 1.0 1.8 1.0 1.2 2.6 3.8 3.8
+ALL DONE 3285s {'calls': 4800, 'cache_hits': 0, 'cost_usd': 4.701363829999992, 'errors': 0, 'out_tokens': 6369258}

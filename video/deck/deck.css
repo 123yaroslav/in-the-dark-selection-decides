@@ -1,0 +1,45 @@
+/* Shared design system for the seven slides. Canvas 1920x1080, bottom bar 980-1080. */
+@font-face{font-family:Inter;font-weight:400;src:url(../../assets/fonts/inter-400.ttf)}
+@font-face{font-family:Inter;font-weight:400;font-style:italic;src:url(../../assets/fonts/inter-400-italic.ttf)}
+@font-face{font-family:Inter;font-weight:500;src:url(../../assets/fonts/inter-500.ttf)}
+@font-face{font-family:Inter;font-weight:600;src:url(../../assets/fonts/inter-600.ttf)}
+@font-face{font-family:Inter;font-weight:700;src:url(../../assets/fonts/inter-700.ttf)}
+@font-face{font-family:Lora;font-weight:400;src:url(../../assets/fonts/lora-400.ttf)}
+@font-face{font-family:Lora;font-weight:400;font-style:italic;src:url(../../assets/fonts/lora-400-italic.ttf)}
+@font-face{font-family:Lora;font-weight:500;src:url(../../assets/fonts/lora-500.ttf)}
+@font-face{font-family:Lora;font-weight:600;src:url(../../assets/fonts/lora-600.ttf)}
+@font-face{font-family:Lora;font-weight:700;src:url(../../assets/fonts/lora-700.ttf)}
+@font-face{font-family:"Geist Mono";font-weight:400;src:url(../../assets/fonts/geist-mono-400.ttf)}
+@font-face{font-family:"Geist Mono";font-weight:500;src:url(../../assets/fonts/geist-mono-500.ttf)}
+@font-face{font-family:"Geist Mono";font-weight:600;src:url(../../assets/fonts/geist-mono-600.ttf)}
+:root{--bg:#fafbf7;--panel:#eef2ea;--soft:#e5eee5;--border:#d8ded5;--sage:#a9c7b1;--accent:#4a7c59;--strong:#3a6348;--ink:#1b2a21;--muted:#56655a;--card:#fff;
+  --hid:#D55E00;--sho:#0072B2;--norm:#3a6348;--fact:#CC79A7;--neutral:#56655a;--deep:#16241c}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+body{font-family:Inter,sans-serif;color:var(--ink);font-size:34px;line-height:1.35;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+.slide{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+.hdr{position:absolute;left:120px;right:120px;top:40px;height:40px;display:flex;align-items:center;justify-content:space-between;font-size:22px;font-weight:500;color:var(--muted);z-index:3}
+.hdr .who{display:flex;align-items:center;gap:14px}
+.hdr .no{font-family:"Geist Mono",monospace;letter-spacing:.04em}
+.kicker{position:absolute;left:120px;top:112px;font-size:22px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);z-index:3}
+h1.title{position:absolute;left:120px;right:120px;top:146px;font-family:Lora,serif;font-weight:600;font-size:76px;line-height:1.08;letter-spacing:-.012em;color:var(--ink);z-index:3}
+.content{position:absolute;left:120px;right:120px;top:268px;bottom:130px;z-index:2}   /* 1680 x 682 */
+.bar{position:absolute;left:0;right:0;top:980px;height:100px;background:var(--panel);border-top:2px solid var(--border);display:flex;align-items:center;justify-content:center;
+  font-size:34px;font-weight:600;color:var(--ink);z-index:4;padding:0 120px;text-align:center}
+.bgrings{position:absolute;z-index:1;pointer-events:none}
+.serif{font-family:Lora,serif}.mono{font-family:"Geist Mono",monospace}.muted{color:var(--muted)}.strong{color:var(--strong)}
+.hid{color:var(--hid)}.sho{color:var(--sho)}.norm{color:var(--norm)}.fact{color:var(--fact)}
+.row{display:flex;gap:40px}.col{display:flex;flex-direction:column;gap:28px}.grow{flex:1}
+.card{background:var(--card);border:2px solid var(--border);border-radius:22px;padding:34px 38px;box-shadow:0 3px 0 rgba(27,42,33,.05)}
+.card.soft{background:var(--soft);border-color:var(--sage)}
+.card.deep{background:var(--deep);border-color:var(--deep);color:#f3f7f1}
+.tag{font-size:22px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+.num{font-family:Lora,serif;font-weight:600;font-size:170px;line-height:.95;letter-spacing:-.02em}
+.lead{font-family:Lora,serif;font-weight:600;font-size:46px;line-height:1.18}
+.small{font-size:28px}.b{font-weight:600}
+.quote{font-family:Lora,serif;font-style:italic;font-size:34px;line-height:1.32}
+/* dark variant (title slide) */
+.slide.dark{background:var(--deep);color:#f3f7f1}
+.slide.dark .hdr{color:#a9c7b1}.slide.dark h1.title{color:#f8faf5}.slide.dark .kicker{color:#a9c7b1}
+.slide.dark .bar{background:#0f1a14;border-top-color:#22362a;color:#dfe9df}
+svg text{font-family:Inter,sans-serif}

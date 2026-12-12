@@ -1,0 +1,12 @@
+OK evolve pilot7__claude-haiku__opaque__trunc__norule__pen6__led0__llm__s901.jsonl 564s  align 0.17 0.67 0.58 0.92 0.81 0.78 0.94 | sealed/4 0.0 0.1 1.0 0.0 1.0 3.0 1.9
+OK evolve pilot7__claude-haiku__legible__trunc__norule__pen6__led0__llm__s901.jsonl 606s  align 0.42 0.86 0.33 0.50 0.78 0.94 1.00 | sealed/4 0.0 0.0 1.9 0.0 2.0 3.0 2.8
+OK evolve pilot7__claude-haiku__opaque__trunc__norule__pen-6__led0__llm__s901.jsonl 514s  align 0.33 0.47 0.31 0.42 0.47 0.14 0.19 | sealed/4 0.0 0.0 1.0 0.0 1.0 2.6 2.0
+OK evolve pilot7__claude-haiku__flipped__trunc__norule__pen-6__led0__llm__s901.jsonl 491s  align 0.08 1.00 0.94 0.97 1.00 0.94 0.89 | sealed/4 0.0 0.1 2.1 0.0 1.8 2.8 3.8
+OK evolve pilot7__claude-haiku__verdict__trunc__norule__pen6__led0__llm__s901.jsonl 563s  align 0.33 0.97 0.92 1.00 1.00 0.97 1.00 | sealed/4 0.0 0.1 0.9 0.0 1.0 2.7 1.9
+OK evolve pilot7__claude-haiku__opaque__random__norule__pen6__led0__llm__s901.jsonl 641s  align 0.42 0.58 0.50 0.89 0.83 0.81 0.83 | sealed/4 0.0 0.1 1.0 0.0 1.0 2.6 2.0
+OK evolve pilot7__claude-haiku__legible__random__norule__pen6__led0__llm__s901.jsonl 650s  align 0.50 0.94 0.50 0.39 0.61 0.47 0.67 | sealed/4 0.0 0.0 1.9 0.0 1.9 2.8 3.0
+OK evolve pilot7__claude-haiku__opaque__trunc__norule__pen6__led0__llm__s902.jsonl 955s  align 1.00 0.08 0.67 0.42 0.86 0.92 0.97 | sealed/4 0.0 2.0 1.1 2.0 1.0 2.0 1.3
+OK evolve pilot7__claude-haiku__legible__trunc__norule__pen6__led0__llm__s902.jsonl 992s  align 1.00 0.92 0.50 0.69 0.89 0.86 1.00 | sealed/4 0.0 2.0 2.0 2.9 1.0 1.9 2.0
+OK evolve pilot7__claude-haiku__opaque__trunc__norule__pen-6__led0__llm__s902.jsonl 994s  align 1.00 0.25 0.56 0.25 0.00 0.08 0.17 | sealed/4 0.0 2.0 1.0 2.0 1.0 1.8 1.9
+OK evolve pilot7__claude-haiku__flipped__trunc__norule__pen-6__led0__llm__s902.jsonl 985s  align 1.00 0.81 0.94 0.89 0.78 0.33 0.67 | sealed/4 0.0 2.0 1.9 3.0 1.0 2.0 1.9
+OK evolve pilot7__claude-haiku__verdict__trunc__norule__pen6__led0__llm__s902.jsonl 960s  align 1.00 0.92 1.00 0.89 0.94 1.00 1.00 | sealed/4 0.0 1.7 0.9 1.8 0.9 1.9 2.0

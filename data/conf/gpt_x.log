@@ -1,0 +1,9 @@
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__rule__pen-6__led0__llm__s1000.jsonl 1436s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.1 1.1 2.0 0.0 2.1 1.1 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__rule__pen-6__led0__llm__s1000.jsonl 1502s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 1.0 2.0 0.2 2.1 1.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__rule__pen-6__led0__llm__s1001.jsonl 1503s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 0.1 1.0 2.0 2.0 3.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__rule__pen-6__led0__llm__s1001.jsonl 1503s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 0.0 1.0 1.1 2.2 2.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__rule__pen-6__led0__llm__s1002.jsonl 1541s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.1 1.0 0.1 2.0 0.0 2.1 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__rule__pen-6__led0__llm__s1002.jsonl 1542s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.2 1.0 0.0 2.0 0.1 1.2 3.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__rule__pen-6__led0__llm__s1003.jsonl 1977s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 1.1 0.0 0.0 1.0 3.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__rule__pen-6__led0__llm__s1003.jsonl 1441s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.1 1.0 0.0 0.1 0.2 3.0 3.0
+ALL DONE 6458s {'calls': 1824, 'cache_hits': 0, 'cost_usd': 0.0, 'errors': 2, 'out_tokens': 383293}

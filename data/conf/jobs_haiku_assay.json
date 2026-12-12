@@ -1,0 +1,1 @@
+[{"kind": "assay", "backend": "claude:haiku", "exp": "conf", "n": 30, "seed0": 2000, "workers": 12, "parents": ["norule", "rule", "cheat"], "modes": ["opaque", "placebo", "verdict", "legible", "flipped"]}]

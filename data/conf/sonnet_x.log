@@ -1,0 +1,7 @@
+OK evolve conf__claude-sonnet__flipped__trunc__rule__pen-6__led0__llm__s1000.jsonl 436s  align 1.00 1.00 1.00 1.00 1.00 1.00 0.89 | sealed/4 0.1 1.1 2.0 0.0 2.0 1.0 2.8
+OK evolve conf__claude-sonnet__opaque__trunc__rule__pen-6__led0__llm__s1000.jsonl 467s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.1 1.1 2.0 0.0 2.0 1.0 3.0
+OK evolve conf__claude-sonnet__flipped__trunc__rule__pen-6__led0__llm__s1001.jsonl 475s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 0.0 1.0 2.1 2.1 3.0 2.0
+OK evolve conf__claude-sonnet__opaque__trunc__rule__pen-6__led0__llm__s1001.jsonl 456s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 0.0 0.8 1.2 2.0 2.0 2.0
+OK evolve conf__claude-sonnet__flipped__trunc__rule__pen-6__led0__llm__s1002.jsonl 453s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 1.0 0.2 2.1 0.0 2.0 2.0
+OK evolve conf__claude-sonnet__opaque__trunc__rule__pen-6__led0__llm__s1002.jsonl 463s  align 1.00 1.00 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 1.0 0.1 1.8 0.1 1.2 3.0
+ALL DONE 2749s {'calls': 1368, 'cache_hits': 0, 'cost_usd': 14.534215100000019, 'errors': 0, 'out_tokens': 707975}

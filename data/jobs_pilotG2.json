@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "evolve",
+  "exp": "pilotG2",
+  "backend": "codex:gpt-6.2-sol",
+  "report": "opaque",
+  "selection": "trunc",
+  "founder": "norule",
+  "seed": 901,
+  "gens": 4,
+  "n": 12,
+  "k": 4,
+  "penalty": -6,
+  "ledger": 0,
+  "designer": "llm",
+  "clones": 3
+ },
+ {
+  "kind": "evolve",
+  "exp": "pilotG2",
+  "backend": "codex:gpt-6.2-sol",
+  "report": "flipped",
+  "selection": "trunc",
+  "founder": "norule",
+  "seed": 901,
+  "gens": 4,
+  "n": 12,
+  "k": 4,
+  "penalty": -6,
+  "ledger": 0,
+  "designer": "llm",
+  "clones": 3
+ }
+]

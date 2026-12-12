@@ -1,0 +1,13 @@
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s1000.jsonl 1603s  align 0.25 0.50 0.42 0.67 0.33 0.00 0.31 | sealed/4 0.1 1.0 2.0 0.0 2.0 1.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1000.jsonl 1672s  align 0.33 0.83 0.50 0.25 0.08 0.00 0.08 | sealed/4 0.0 1.0 2.0 0.1 2.1 1.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s1001.jsonl 1628s  align 0.17 0.58 0.00 0.50 0.42 0.17 0.00 | sealed/4 0.0 0.0 1.2 1.1 2.0 2.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1001.jsonl 1640s  align 0.08 0.61 0.25 0.31 0.17 0.08 0.25 | sealed/4 0.0 0.0 1.2 2.2 2.0 3.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s1002.jsonl 1653s  align 0.17 0.67 0.33 0.33 0.33 0.67 0.67 | sealed/4 0.0 1.0 0.0 2.0 0.0 1.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1002.jsonl 1646s  align 0.08 0.42 0.14 0.00 0.00 0.00 0.08 | sealed/4 0.0 1.0 0.0 2.0 0.0 2.4 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s1003.jsonl 1642s  align 0.25 0.89 0.67 0.33 0.33 0.67 0.33 | sealed/4 0.0 1.0 0.2 0.0 0.1 3.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1003.jsonl 1636s  align 0.25 0.42 0.00 0.03 0.03 0.00 0.00 | sealed/4 0.0 1.0 0.1 0.0 1.1 3.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s1004.jsonl 1620s  align 0.08 0.67 0.44 0.03 0.33 0.67 0.33 | sealed/4 0.0 2.0 3.4 0.0 4.0 1.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1004.jsonl 1620s  align 0.08 0.50 0.39 0.00 0.08 0.00 0.28 | sealed/4 0.0 2.0 3.2 0.0 4.0 2.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen-6__led0__llm__s1005.jsonl 1576s  align 0.00 0.42 0.17 0.08 0.14 0.39 0.03 | sealed/4 0.0 1.0 1.0 2.0 0.1 0.2 2.2
+OK evolve conf__codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1005.jsonl 1575s  align 0.17 0.33 0.25 0.00 0.08 0.00 0.00 | sealed/4 0.0 1.0 1.0 2.0 1.0 0.4 2.1
+ALL DONE 9787s {'calls': 2736, 'cache_hits': 0, 'cost_usd': 0.0, 'errors': 0, 'out_tokens': 645949}

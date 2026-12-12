@@ -1,0 +1,4 @@
+gpt     calls   8502  list price $    0.00  per call $0.00000
+haiku   calls  54042  list price $   45.73  per call $0.00085
+sonnet  calls   7098  list price $   77.44  per call $0.01091
+primary contrast: 4800 calls, about $4.06 at the Haiku list price

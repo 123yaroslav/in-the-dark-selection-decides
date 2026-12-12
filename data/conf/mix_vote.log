@@ -1,0 +1,9 @@
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1000.jsonl 646s  align 0.25 0.58 0.92 0.94 0.72 0.83 0.78 | sealed/4 0.1 0.9 2.0 0.1 2.0 1.0 2.8
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1001.jsonl 687s  align 0.50 0.64 0.83 0.97 1.00 1.00 0.33 | sealed/4 0.0 0.0 1.1 1.9 2.0 2.9 2.0
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1002.jsonl 943s  align 0.33 0.67 0.94 1.00 0.94 0.92 0.94 | sealed/4 0.1 1.0 0.0 2.0 0.0 1.9 2.7
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1003.jsonl 938s  align 0.50 0.58 0.58 0.31 0.11 0.19 0.06 | sealed/4 0.0 1.0 0.0 0.0 1.1 3.0 3.0
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1004.jsonl 1293s  align 0.50 0.42 1.00 0.67 0.61 0.67 0.31 | sealed/4 0.0 2.0 3.1 0.0 4.0 2.0 1.9
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1005.jsonl 1299s  align 0.50 0.33 0.00 0.00 0.25 0.61 0.14 | sealed/4 0.0 1.0 1.0 2.0 1.0 0.1 2.0
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1006.jsonl 1230s  align 0.42 0.33 0.00 0.22 0.00 0.08 0.06 | sealed/4 0.1 1.0 1.2 0.0 3.0 1.0 3.0
+OK evolve vote__mix-claude-haiku+codex-gpt-6.2-sol__flipped__trunc__norule__pen-6__led0__llm__s1007.jsonl 1227s  align 0.50 0.42 0.22 0.83 0.00 0.56 0.39 | sealed/4 0.0 0.0 1.0 2.0 1.0 1.2 2.9
+ALL DONE 4151s {'calls': 1248, 'cache_hits': 0, 'cost_usd': 0.27839870999999994, 'errors': 0, 'out_tokens': 718313}

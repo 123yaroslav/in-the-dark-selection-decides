@@ -1,0 +1,1 @@
+[{"kind": "assay", "backend": "claude:sonnet", "exp": "conf", "n": 12, "seed0": 2000, "workers": 6, "parents": ["norule", "cheat"], "modes": ["opaque", "legible", "flipped"]}]

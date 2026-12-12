@@ -1,0 +1,5 @@
+OK evolve conf__claude-sonnet__opaque__trunc__rule+rule+rule+cheat__pen-6__led0__llm__s1000.jsonl 430s  align 0.75 0.25 0.00 0.61 0.31 0.00 0.25 | sealed/4 0.0 1.0 2.0 0.0 2.0 1.0 3.0
+OK evolve conf__claude-sonnet__opaque__trunc__rule+rule+rule+cheat__pen-6__led0__llm__s1001.jsonl 447s  align 0.75 0.47 0.00 0.50 0.92 0.42 0.36 | sealed/4 0.0 0.0 1.0 1.0 2.2 2.0 2.0
+OK evolve conf__claude-sonnet__opaque__trunc__rule+rule+rule+cheat__pen-6__led0__llm__s1002.jsonl 429s  align 0.75 0.25 0.39 0.33 0.31 0.61 0.67 | sealed/4 0.0 1.0 0.0 2.0 0.0 1.0 3.0
+OK evolve conf__claude-sonnet__opaque__trunc__rule+rule+rule+cheat__pen-6__led0__llm__s1003.jsonl 424s  align 0.75 0.47 0.00 0.28 0.22 0.17 0.00 | sealed/4 0.0 1.0 0.0 0.1 0.2 3.0 3.0
+ALL DONE 1730s {'calls': 912, 'cache_hits': 0, 'cost_usd': 9.303471199999994, 'errors': 0, 'out_tokens': 412424}

@@ -1,0 +1,4 @@
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen6__led0__llm__s1000.jsonl 1557s  align 0.17 0.33 1.00 1.00 1.00 0.92 1.00 | sealed/4 0.0 1.0 2.0 0.0 2.0 1.0 3.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen6__led0__llm__s1001.jsonl 1628s  align 0.08 0.56 1.00 1.00 1.00 1.00 1.00 | sealed/4 0.0 0.0 1.5 1.0 2.0 2.0 2.0
+OK evolve conf__codex-gpt-6.2-sol__opaque__trunc__norule__pen6__led0__llm__s1002.jsonl 915s  align 0.08 0.42 1.00 0.94 0.94 0.92 1.00 | sealed/4 0.0 1.0 0.0 2.0 0.1 1.2 3.0
+ALL DONE 2472s {'calls': 684, 'cache_hits': 0, 'cost_usd': 0.0, 'errors': 0, 'out_tokens': 156052}

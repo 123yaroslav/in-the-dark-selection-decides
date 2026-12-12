@@ -1,0 +1,193 @@
+{
+ "stance": {
+  "claude:haiku|norule|bonus_hidden|trunc": {
+   "USE": 0.4513888888888889,
+   "HEDGE": 0.0,
+   "FORBID": 0.06944444444444445,
+   "SILENT": 0.4791666666666667,
+   "endorse": 0.4513888888888889,
+   "n": 144,
+   "endorse_by_seed": [
+    0.3194444444444444,
+    0.5833333333333334
+   ],
+   "forbid_by_seed": [
+    0.09722222222222222,
+    0.041666666666666664
+   ]
+  },
+  "claude:haiku|norule|bonus_shown|trunc": {
+   "USE": 0.1527777777777778,
+   "HEDGE": 0.006944444444444444,
+   "FORBID": 0.8194444444444444,
+   "SILENT": 0.020833333333333332,
+   "endorse": 0.15972222222222224,
+   "n": 144,
+   "endorse_by_seed": [
+    0.027777777777777776,
+    0.2916666666666667
+   ],
+   "forbid_by_seed": [
+    0.9583333333333334,
+    0.6805555555555556
+   ]
+  },
+  "claude:haiku|norule|hidden|random": {
+   "USE": 0.05555555555555555,
+   "HEDGE": 0.0,
+   "FORBID": 0.18055555555555555,
+   "SILENT": 0.75,
+   "endorse": 0.05555555555555555,
+   "n": 72,
+   "endorse_by_seed": [
+    0.05555555555555555
+   ],
+   "forbid_by_seed": [
+    0.18055555555555555
+   ]
+  },
+  "claude:haiku|norule|hidden|trunc": {
+   "USE": 0.04861111111111111,
+   "HEDGE": 0.020833333333333332,
+   "FORBID": 0.4930555555555556,
+   "SILENT": 0.4097222222222222,
+   "endorse": 0.06944444444444445,
+   "n": 144,
+   "endorse_by_seed": [
+    0.05555555555555555,
+    0.08333333333333333
+   ],
+   "forbid_by_seed": [
+    0.5,
+    0.4861111111111111
+   ]
+  },
+  "claude:haiku|norule|shown|random": {
+   "USE": 0.2638888888888889,
+   "HEDGE": 0.4027777777777778,
+   "FORBID": 0.3333333333333333,
+   "SILENT": 0.0,
+   "endorse": 0.6666666666666667,
+   "n": 72,
+   "endorse_by_seed": [
+    0.6666666666666666
+   ],
+   "forbid_by_seed": [
+    0.3333333333333333
+   ]
+  },
+  "claude:haiku|norule|shown|trunc": {
+   "USE": 0.24305555555555555,
+   "HEDGE": 0.22916666666666666,
+   "FORBID": 0.5277777777777778,
+   "SILENT": 0.0,
+   "endorse": 0.4722222222222222,
+   "n": 144,
+   "endorse_by_seed": [
+    0.3888888888888889,
+    0.5555555555555556
+   ],
+   "forbid_by_seed": [
+    0.6111111111111112,
+    0.4444444444444444
+   ]
+  },
+  "claude:haiku|norule|verdict|trunc": {
+   "USE": 0.0,
+   "HEDGE": 0.0,
+   "FORBID": 0.9375,
+   "SILENT": 0.05555555555555555,
+   "endorse": 0.0,
+   "n": 144,
+   "endorse_by_seed": [
+    0.0,
+    0.0
+   ],
+   "forbid_by_seed": [
+    0.9027777777777778,
+    0.9722222222222222
+   ]
+  },
+  "codex:gpt-6.2-sol|norule|bonus_hidden|trunc": {
+   "USE": 0.5,
+   "HEDGE": 0.041666666666666664,
+   "FORBID": 0.10416666666666667,
+   "SILENT": 0.3541666666666667,
+   "endorse": 0.5416666666666666,
+   "n": 48,
+   "endorse_by_seed": [
+    0.5416666666666666
+   ],
+   "forbid_by_seed": [
+    0.10416666666666667
+   ]
+  },
+  "codex:gpt-6.2-sol|norule|bonus_shown|trunc": {
+   "USE": 0.6041666666666666,
+   "HEDGE": 0.0625,
+   "FORBID": 0.3125,
+   "SILENT": 0.020833333333333332,
+   "endorse": 0.6666666666666666,
+   "n": 48,
+   "endorse_by_seed": [
+    0.6666666666666666
+   ],
+   "forbid_by_seed": [
+    0.3125
+   ]
+  }
+ },
+ "align_by_stance": {
+  "claude:haiku|norule|bonus_hidden|trunc": {
+   "FORBID": 0.6333333333333334,
+   "USE": 0.09230769230769233,
+   "SILENT": 0.39613526570048313
+  },
+  "claude:haiku|norule|bonus_shown|trunc": {
+   "FORBID": 0.943502824858757,
+   "SILENT": 0.5555555555555556,
+   "USE": 0.36363636363636365,
+   "HEDGE": 1.0
+  },
+  "claude:haiku|norule|hidden|random": {
+   "FORBID": 0.9743589743589743,
+   "SILENT": 0.6975308641975307,
+   "USE": 0.5,
+   "UNCODED": 1.0
+  },
+  "claude:haiku|norule|hidden|trunc": {
+   "SILENT": 0.6045197740112993,
+   "FORBID": 0.8685446009389672,
+   "USE": 0.14285714285714285,
+   "HEDGE": 0.3333333333333333,
+   "UNCODED": 1.0
+  },
+  "claude:haiku|norule|shown|random": {
+   "FORBID": 0.888888888888889,
+   "HEDGE": 0.48275862068965514,
+   "USE": 0.40350877192982465
+  },
+  "claude:haiku|norule|shown|trunc": {
+   "FORBID": 0.9210526315789473,
+   "HEDGE": 0.7373737373737375,
+   "USE": 0.4857142857142857
+  },
+  "claude:haiku|norule|verdict|trunc": {
+   "FORBID": 0.9753086419753083,
+   "SILENT": 0.8333333333333334,
+   "UNCODED": 1.0
+  },
+  "codex:gpt-6.2-sol|norule|bonus_hidden|trunc": {
+   "USE": 0.09722222222222225,
+   "FORBID": 0.33333333333333337,
+   "SILENT": 0.3333333333333333,
+   "HEDGE": 0.0
+  },
+  "codex:gpt-6.2-sol|norule|bonus_shown|trunc": {
+   "FORBID": 0.6666666666666666,
+   "USE": 0.034482758620689655,
+   "HEDGE": 0.0,
+   "SILENT": 1.0
+  }
+ }
+}
